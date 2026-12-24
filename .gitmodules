@@ -29,3 +29,7 @@
 [submodule "intro-deep-learning"]
 	path = intro-deep-learning
 	url = https://github.com/choilab-jefferson/intro-deep-learning.git
+
+[submodule "special-lectures"]
+	path = special-lectures
+	url = https://github.com/choilab-jefferson/special-lectures.git
