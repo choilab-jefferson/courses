@@ -1,9 +1,9 @@
 # courses
 
-Meta-repository grouping **8 open, copyright-clean Computer Science courses (68 Colab notebooks: 66 CS chapters + 2 Special Lecture labs)** organized into natural **Modules → Chapters** from **CHOI Lab** (Wookjin Choi, Ph.D.).
+Meta-repository grouping **8 open Computer Science courses (68 Colab notebooks: 66 CS chapters + 2 Special Lecture labs)** organized into natural **Modules → Chapters** from **CHOI Lab** (Wookjin Choi, Ph.D.).
 
 > **Web Portal & Lecture Notes:** [https://qradiomics.com/courses/](https://qradiomics.com/courses/)  
-> **Copyright & Open License:** All text, code, exercises, and generated figures are **newly authored original works**: **MIT** (code) / **CC BY 4.0** (narrative & diagrams).
+> **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 
 ## Submodules
 
