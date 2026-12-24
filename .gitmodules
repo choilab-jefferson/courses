@@ -13,3 +13,7 @@
 [submodule "intro-deep-learning"]
 	path = intro-deep-learning
 	url = https://github.com/choilab-jefferson/intro-deep-learning.git
+
+[submodule "intro-machine-learning"]
+	path = intro-machine-learning
+	url = https://github.com/choilab-jefferson/intro-machine-learning.git
