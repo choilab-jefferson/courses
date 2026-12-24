@@ -1,19 +1,31 @@
+[submodule "intro-programming"]
+	path = intro-programming
+	url = https://github.com/choilab-jefferson/intro-programming.git
+
 [submodule "discrete-structures"]
 	path = discrete-structures
 	url = https://github.com/choilab-jefferson/discrete-structures.git
+
+[submodule "data-structures"]
+	path = data-structures
+	url = https://github.com/choilab-jefferson/data-structures.git
 
 [submodule "algorithms"]
 	path = algorithms
 	url = https://github.com/choilab-jefferson/algorithms.git
 
+[submodule "computer-networks"]
+	path = computer-networks
+	url = https://github.com/choilab-jefferson/computer-networks.git
+
 [submodule "parallel-programming"]
 	path = parallel-programming
 	url = https://github.com/choilab-jefferson/parallel-programming.git
 
-[submodule "intro-deep-learning"]
-	path = intro-deep-learning
-	url = https://github.com/choilab-jefferson/intro-deep-learning.git
-
 [submodule "intro-machine-learning"]
 	path = intro-machine-learning
 	url = https://github.com/choilab-jefferson/intro-machine-learning.git
+
+[submodule "intro-deep-learning"]
+	path = intro-deep-learning
+	url = https://github.com/choilab-jefferson/intro-deep-learning.git
