@@ -1,0 +1,15 @@
+[submodule "discrete-structures"]
+	path = discrete-structures
+	url = https://github.com/choilab-jefferson/discrete-structures.git
+
+[submodule "algorithms"]
+	path = algorithms
+	url = https://github.com/choilab-jefferson/algorithms.git
+
+[submodule "parallel-programming"]
+	path = parallel-programming
+	url = https://github.com/choilab-jefferson/parallel-programming.git
+
+[submodule "intro-deep-learning"]
+	path = intro-deep-learning
+	url = https://github.com/choilab-jefferson/intro-deep-learning.git
